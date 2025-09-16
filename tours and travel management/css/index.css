@@ -1,0 +1,308 @@
+/*navbar*/
+.navbar{
+    display:flex;
+    flex-direction:row;
+    gap:80px;
+    margin-left:30px;
+}
+.logo{
+    margin-top:10px;
+}
+.anchor a{
+    text-decoration: none;
+    margin-left:30px;
+    font-size:20px;
+    color:black;
+}
+.anchor{
+    margin-top:50px;
+}
+.searchbar{
+    display:flex;
+    flex-direction:row;
+    gap:50px;
+    border:1px solid blue;
+    border-radius:10px;
+    height:40px;
+    margin-top:40px;
+    width:200px;
+    margin-left:50px;
+}
+.searchbar p{
+    font-size:20px;
+    margin-top:5px;
+    padding:10px;
+    color:black;
+}
+.sign{
+    margin-top:50px;
+}
+@media(max-width:767px){
+   .navbar{
+    display:flex;
+    flex-direction:row;
+    gap:20px;
+    margin-left:10px;
+} 
+.anchor a{
+    text-decoration: none;
+    margin-left:10px;
+    font-size:10px;
+}
+.searchbar{
+    display:flex;
+    flex-direction:row;
+    gap:10px;
+    border:1px solid blue;
+    border-radius:10px;
+    height:40px;
+    margin-top:40px;
+    width:80px;
+    margin-left:20px;
+}
+.searchbar p{
+    font-size:10px;
+}
+.searchbar img{
+    width:20px;
+    height:30px;
+}
+}
+@media((min-width:767px) and (max-width:1024px)){
+.navbar{
+    display:flex;
+    flex-direction:row;
+    gap:50px;
+    margin-left:10px;
+} 
+.anchor{
+    display:grid;
+    grid-template-columns: repeat(3,1fr);
+}
+.anchor a{
+    text-decoration: none;
+    margin-left:10px;
+    font-size:15px;
+}
+.searchbar{
+    display:flex;
+    flex-direction:row;
+    gap:10px;
+    border:1px solid blue;
+    border-radius:10px;
+    height:40px;
+    margin-top:40px;
+    width:80px;
+    margin-left:20px;
+}
+.searchbar p{
+    font-size:10px;
+}
+.searchbar img{
+    width:20px;
+    height:30px;
+}
+}
+/*backgroundimage page*/
+.background{
+    position:absolute;
+}
+.content{
+    position:relative;
+    top:50px;
+    margin-left:50px;
+    color:white;
+    font-size:20px;
+}
+.content button{
+    background-color: yellow;
+    border-radius:10px;
+    height:30px;
+    font-size:20px;
+}
+.content p{
+    margin-left:10px;
+    font-size:25px;
+}
+.white p{
+background-color: white;
+color:black;
+width:250px;
+margin-left:10px;
+text-align: center;
+border-radius:10px;
+}
+.white{
+    display:flex;
+flex-direction:row;
+gap:10px;
+margin-left:50px;
+margin-top:-30px;
+}
+.white button{
+    background-color: blue;
+    color:white;
+    margin-top:20px;
+    width:100px;
+}
+/*homepage gallery*/
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:100px;
+    margin:50px;
+}
+.image img{
+    position:absolute;
+    width:380px;
+    height:350px;
+    margin-top:100px;
+}
+.one p{
+    position:relative;
+    background-color: yellow;
+    color:black;
+    width:300px;
+    height:30px;
+    top:400px;
+    left:40px;
+padding-left:20px;
+border-radius:10px;
+font-size:20px;
+}
+.two p{
+   position:relative;
+    background-color: yellow;
+    color:black;
+    width:300px;
+    height:30px;
+    top:600px;
+    left:40px;
+padding-left:20px;
+border-radius:10px;
+font-size:20px; 
+}
+.images img{
+    position:absolute;
+    width:380px;
+    height:350px;
+    margin-top:300px;
+}
+@media(max-width:767px){
+  .gallery{
+    display:grid;
+    grid-template-columns:repeat(1,1fr);
+    gap:100px;
+    margin-left:150px;
+}  
+}
+@media((min-width:767px) and (max-width:1024px)){
+    .gallery{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:100px;
+    margin:50px;
+}
+}
+/*himachal imahe*/
+.himachal img{
+width:100%;
+height:400px;
+margin-top:600px;
+}
+/*International,Domestic and honeymoon package*/
+.international h1,p{
+    text-align:center;
+}
+.galle{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:5px;
+}
+.boxdetails{
+    border:1px solid black;
+    width:240px;
+    margin-left:50px;
+}
+.boxdetails img{
+    padding:10px;
+    border-radius:10px;
+}
+.roe{
+    display:flex;
+    flex-direction:row;
+    gap:60px;
+    margin-left:20px;
+    margin-top:-10px;
+    line-height:10px;
+}
+@media(max-width:767px){
+  .galle{
+display:grid;
+grid-template-columns:repeat(1,1fr);
+gap:5px;
+margin-left:100px;
+}  
+}
+@media((min-width:767px) and (max-width:1024px)){
+    .galle{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:5px;
+}
+}
+.packagegallery{
+    background-color:rgb(245, 232, 245);
+    padding:50px;
+}
+.packagegallery p{
+    color:black;
+}
+/*last page*/
+.lastpage{
+    display:flex;
+    flex-direction:row;
+    gap:100px;
+    padding-left:50px;
+   
+}
+.on{
+    display:flex;
+    flex-direction:row;gap:20px;
+}
+.on img{
+    width:20px;
+    height:30px;
+    margin-top:10px;
+}
+.three h1,p{
+    color:white;
+}
+.last{
+    width:100%;
+    height:100%;
+    background-color: rgb(117, 98, 98);
+}
+.der{
+    text-align: center;
+    color:white;
+    font-size:20px;
+    margin:10px;
+    padding-bottom:20px;
+}
+@media(max-width:767px){
+ .lastpage{
+    display:flex;
+    flex-direction:column;
+    gap:30px;
+    padding-left:50px;  
+}   
+}
+@media((min-width:767px) and (max-width:1024px)){
+  .lastpage{
+    display:flex;
+    flex-direction:row;
+    gap:10px;
+    padding-left:50px;  
+}   
+}

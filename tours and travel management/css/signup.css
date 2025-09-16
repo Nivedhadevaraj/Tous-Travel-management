@@ -1,0 +1,217 @@
+/*navbar*/
+.navbar{
+    display:flex;
+    flex-direction:row;
+    gap:80px;
+    margin-left:30px;
+}
+.logo{
+    margin-top:10px;
+}
+.anchor a{
+    text-decoration: none;
+    margin-left:30px;
+    font-size:20px;
+    color:black;
+}
+.anchor{
+    margin-top:50px;
+}
+.searchbar{
+    display:flex;
+    flex-direction:row;
+    gap:50px;
+    border:1px solid blue;
+    border-radius:10px;
+    height:40px;
+    margin-top:40px;
+    width:200px;
+    margin-left:50px;
+}
+.searchbar p{
+    font-size:20px;
+    margin-top:5px;
+    padding:10px;
+    color:black;
+}
+.sign{
+    margin-top:50px;
+}
+@media(max-width:767px){
+   .navbar{
+    display:flex;
+    flex-direction:row;
+    gap:20px;
+    margin-left:10px;
+} 
+.anchor a{
+    text-decoration: none;
+    margin-left:10px;
+    font-size:10px;
+}
+.searchbar{
+    display:flex;
+    flex-direction:row;
+    gap:10px;
+    border:1px solid blue;
+    border-radius:10px;
+    height:40px;
+    margin-top:40px;
+    width:80px;
+    margin-left:20px;
+}
+.searchbar p{
+    font-size:10px;
+}
+.searchbar img{
+    width:20px;
+    height:30px;
+}
+}
+@media((min-width:767px) and (max-width:1024px)){
+.navbar{
+    display:flex;
+    flex-direction:row;
+    gap:50px;
+    margin-left:10px;
+} 
+.anchor{
+    display:grid;
+    grid-template-columns: repeat(3,1fr);
+}
+.anchor a{
+    text-decoration: none;
+    margin-left:10px;
+    font-size:15px;
+}
+.searchbar{
+    display:flex;
+    flex-direction:row;
+    gap:10px;
+    border:1px solid blue;
+    border-radius:10px;
+    height:40px;
+    margin-top:40px;
+    width:80px;
+    margin-left:20px;
+}
+.searchbar p{
+    font-size:10px;
+}
+.searchbar img{
+    width:20px;
+    height:30px;
+}
+}
+/*signup form*/
+.form{
+    text-align:center;
+    width:500px;
+    height:100%;
+    margin-left:400px;
+    margin-top:20px;
+    padding:30px;
+}
+.form hr{
+    width:200px;
+}
+.robobox{
+    display:flex;
+    flex-direction:row;
+    gap:20px;
+    border:1px solid black;
+    width:200px;
+    height:30px;
+    padding-left:10px;
+    padding-bottom:10px;
+    margin-left:150px;
+    margin-top:70px;
+    background-color: aliceblue;
+}
+.empty{
+    width:10px;
+    height:10px;
+    border:1px solid black;
+    }
+    .form button{
+        margin:20px;
+        width:200px;
+        height:50px;
+        background-color: blue;
+        color:white;
+        font-size: 20px;
+    }
+    .center{
+        font-size: 3rem;
+    }
+    .line{
+        display:flex;
+        flex-direction: row;
+        height:0px;
+        margin-bottom:50px;
+        font-size: 20px;;
+    }
+    .line hr{
+        width:200px;
+    }
+    .form p{
+        color:black;
+    }
+    @media(max-width:767px){
+.form{
+    margin-left:100px;
+}
+    }
+    @media((min-width:767px) and (max-width:1024px)){
+.form{
+    margin-left:200px;
+}
+    }
+     /*last page*/
+.lastpage{
+    display:flex;
+    flex-direction:row;
+    gap:100px;
+    padding-left:50px;
+   
+}
+.on{
+    display:flex;
+    flex-direction:row;gap:20px;
+}
+.on img{
+    width:20px;
+    height:30px;
+    margin-top:10px;
+}
+.three h1,p{
+    color:white;
+}
+.last{
+    width:100%;
+    height:100%;
+    background-color: rgb(117, 98, 98);
+}
+.der{
+    text-align: center;
+    color:white;
+    font-size:20px;
+    margin:10px;
+    padding-bottom:20px;
+}
+@media(max-width:767px){
+ .lastpage{
+    display:flex;
+    flex-direction:column;
+    gap:30px;
+    padding-left:50px;  
+}   
+}
+@media((min-width:767px) and (max-width:1024px)){
+  .lastpage{
+    display:flex;
+    flex-direction:row;
+    gap:10px;
+    padding-left:50px;  
+}   
+}
